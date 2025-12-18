@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Huur Lego</title>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+ <a href="index.html" class="brand">HUUR LEGO</a>
+ <nav>
+   <ul>
+     <li><a aria-current="page" href="index.html">Home</a></li>
+     <li><a href="about.html">About</a></li>
+     <li><a href="contact.html">Contact</a></li>
+   </ul>
+ </nav>
+</header>
+
+
+<main>
+ <section class="hero">
+   <div class="hero-text">
+     <h1>Bouw groots.<br>Huur slim.</h1>
+     <p>Huur iconische LEGO® sets voor een vaste periode. Geen opslag. Geen hoge aankoopkosten. Wel maximale bouwervaring.</p>
+     <a href="#sets" class="cta">Bekijk sets</a>
+   </div>
+   <figure class="hero-image">
+     <img src="images/frontpage.jpg" alt="LEGO Death Star">
+     <figcaption>Star Wars Death Star — 9023 stukjes</figcaption>
+   </figure>
+ </section>
+
+
+ <section id="sets" class="grid">
+   <article class="card">
+     <img src="images/vliegtuig.jpg" alt="LEGO set">
+     <h3>Star Wars</h3>
+     <p>Van X-Wings tot megastructuren.</p>
+   </article>
+   <article class="card">
+     <img src="images/gizeh.jpeg" alt="LEGO set">
+     <h3>Architectuur</h3>
+     <p>Iconische gebouwen in detail.</p>
+   </article>
+   <article class="card">
+     <img src="images/werktuig.jpg" alt="LEGO set">
+     <h3>Technic</h3>
+     <p>Mechaniek, motoren en beweging.</p>
+   </article>
+ </section>
+</main>
+
+
+<footer>
+ <small>&copy; <span id="year"></span> Huur Lego</small>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
